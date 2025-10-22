@@ -36,6 +36,13 @@ export default function PortfolioNav() {
           >
             Contact
           </a>
+          <a
+            href="/resume.pdf"
+            download
+            className="text-gray-700 hover:text-gray-900 dark:text-gray-200"
+          >
+            Resume
+          </a>
         </div>
       </div>
     </nav>
